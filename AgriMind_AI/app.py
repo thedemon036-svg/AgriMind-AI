@@ -40,7 +40,7 @@ def ask_gemini(prompt, image_bytes=None, mime_type=None):
     client = get_gemini_client()
     if not client:
         return None
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     try:
         contents = [prompt]
         if image_bytes:
