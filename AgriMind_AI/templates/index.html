@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriMind AI | Smart Farming Companion</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">🌱</span><span>AgriMind <b>AI</b><small>SMART FARMING COMPANION</small></span></a>
+  <div class="top-actions">
+    <span class="status"><i></i> Farming assistant online</span>
+    <select id="languageSelect" aria-label="Choose language">
+      <option value="en">English</option><option value="kn">ಕನ್ನಡ</option>
+    </select>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow" data-en="AI-POWERED AGRICULTURE" data-kn="ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಆಧಾರಿತ ಕೃಷಿ">AI-POWERED AGRICULTURE</span>
+      <h1 data-en="Grow smarter.<br>Farm better." data-kn="ಬುದ್ಧಿವಂತ ಕೃಷಿ.<br>ಉತ್ತಮ ಬೆಳೆ.">Grow smarter.<br>Farm better.</h1>
+      <p data-en="Practical farming guidance, powered by AI and designed for every farmer." data-kn="ಪ್ರತಿ ರೈತರಿಗಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ಕೃಷಿ ಮಾರ್ಗದರ್ಶನ.">Practical farming guidance, powered by AI and designed for every farmer.</p>
+      <a class="hero-link" href="#assistant" data-en="Ask AgriMind ↓" data-kn="AgriMind ಅನ್ನು ಕೇಳಿ ↓">Ask AgriMind ↓</a>
+    </div>
+    <div class="hero-art">
+      <div class="sun"></div><div class="field field-back"></div><div class="field field-front"></div>
+      <div class="plant">🌾</div><div class="floating-card">✦ <span data-en="AI farming insights" data-kn="AI ಕೃಷಿ ಮಾಹಿತಿ">AI farming insights</span></div>
+    </div>
+  </section>
+
+  <section class="welcome-row">
+    <div><h2 data-en="Your farm, your AI companion" data-kn="ನಿಮ್ಮ ಹೊಲಕ್ಕೆ AI ಸಹಾಯಕ">Your farm, your AI companion</h2>
+    <p data-en="Choose a tool to get started." data-kn="ಪ್ರಾರಂಭಿಸಲು ಒಂದು ಸಾಧನವನ್ನು ಆಯ್ಕೆಮಾಡಿ.">Choose a tool to get started.</p></div>
+    <div class="mini-tag">🌿 <span data-en="Built for farmers" data-kn="ರೈತರಿಗಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ">Built for farmers</span></div>
+  </section>
+
+  <section class="feature-grid">
+    <a class="feature-card" href="#assistant"><span class="feature-icon green">💬</span><h3 data-en="AI Farming Chat" data-kn="AI ಕೃಷಿ ಚಾಟ್">AI Farming Chat</h3><p data-en="Ask questions about crops, pests and farming practices." data-kn="ಬೆಳೆ, ಕೀಟ ಮತ್ತು ಕೃಷಿ ಪದ್ಧತಿಗಳ ಬಗ್ಗೆ ಕೇಳಿ.">Ask questions about crops, pests and farming practices.</p><span class="card-arrow">↗</span></a>
+    <a class="feature-card" href="#disease"><span class="feature-icon orange">🍃</span><h3 data-en="Plant Health Check" data-kn="ಸಸ್ಯ ಆರೋಗ್ಯ ಪರಿಶೀಲನೆ">Plant Health Check</h3><p data-en="Upload a leaf photo for AI-assisted symptom review." data-kn="ಎಲೆಯ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಲಕ್ಷಣಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.">Upload a leaf photo for AI-assisted symptom review.</p><span class="card-arrow">↗</span></a>
+    <a class="feature-card" href="#crop"><span class="feature-icon blue">🧪</span><h3 data-en="Crop Advisor" data-kn="ಬೆಳೆ ಸಲಹೆಗಾರ">Crop Advisor</h3><p data-en="Explore crop options using soil and rainfall inputs." data-kn="ಮಣ್ಣು ಮತ್ತು ಮಳೆಯ ಮಾಹಿತಿಯಿಂದ ಬೆಳೆ ಆಯ್ಕೆಗಳನ್ನು ತಿಳಿಯಿರಿ.">Explore crop options using soil and rainfall inputs.</p><span class="card-arrow">↗</span></a>
+    <a class="feature-card" href="#weather"><span class="feature-icon yellow">☀️</span><h3 data-en="Local Weather" data-kn="ಸ್ಥಳೀಯ ಹವಾಮಾನ">Local Weather</h3><p data-en="Check current weather for a town or district." data-kn="ಊರು ಅಥವಾ ಜಿಲ್ಲೆಯ ಪ್ರಸ್ತುತ ಹವಾಮಾನ ಪರಿಶೀಲಿಸಿ.">Check current weather for a town or district.</p><span class="card-arrow">↗</span></a>
+  </section>
+
+  <section class="workspace" id="assistant">
+    <div class="section-heading"><div><span class="eyebrow">AGRI ASSISTANT</span><h2 data-en="Ask AgriMind anything" data-kn="AgriMind ಅನ್ನು ಏನು ಬೇಕಾದರೂ ಕೇಳಿ">Ask AgriMind anything</h2></div><span class="live-pill">● <span data-en="Ready to help" data-kn="ಸಹಾಯಕ್ಕೆ ಸಿದ್ಧ">Ready to help</span></span></div>
+    <div class="chat-box">
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot"><div class="avatar">🌱</div><div class="bubble"><b>AgriMind AI</b><p data-en="Namaste! Tell me about your crop or farming question. For better guidance, include your location and crop growth stage." data-kn="ನಮಸ್ಕಾರ! ನಿಮ್ಮ ಬೆಳೆ ಅಥವಾ ಕೃಷಿ ಪ್ರಶ್ನೆಯನ್ನು ತಿಳಿಸಿ. ಉತ್ತಮ ಸಲಹೆಗಾಗಿ ನಿಮ್ಮ ಸ್ಥಳ ಮತ್ತು ಬೆಳೆಯ ಹಂತವನ್ನು ತಿಳಿಸಿ.">Namaste! Tell me about your crop or farming question. For better guidance, include your location and crop growth stage.</p></div></div>
+      </div>
+      <form id="chatForm" class="chat-form"><input id="chatInput" placeholder="Ask about crops, soil, pests..." required><button type="submit" id="sendBtn">Send ↑</button></form>
+      <div class="chat-note" data-en="AI guidance can be imperfect. Verify important decisions with a local agriculture expert." data-kn="AI ಸಲಹೆಯಲ್ಲಿ ತಪ್ಪುಗಳಿರಬಹುದು. ಪ್ರಮುಖ ನಿರ್ಧಾರಗಳಿಗೆ ಸ್ಥಳೀಯ ಕೃಷಿ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ.">AI guidance can be imperfect. Verify important decisions with a local agriculture expert.</div>
+    </div>
+  </section>
+
+  <section class="tools-grid">
+    <div class="tool-panel" id="disease">
+      <div class="tool-title"><span class="feature-icon orange">🍃</span><div><h2 data-en="Plant health check" data-kn="ಸಸ್ಯ ಆರೋಗ್ಯ ಪರಿಶೀಲನೆ">Plant health check</h2><p data-en="Upload a clear crop or leaf photo." data-kn="ಬೆಳೆ ಅಥವಾ ಎಲೆಯ ಸ್ಪಷ್ಟ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.">Upload a clear crop or leaf photo.</p></div></div>
+      <form id="diseaseForm"><label class="upload-area" for="plantImage"><span>＋</span><b data-en="Choose plant image" data-kn="ಸಸ್ಯದ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ">Choose plant image</b><small>JPG, PNG or WEBP · Max 8 MB</small><input type="file" id="plantImage" accept="image/png,image/jpeg,image/webp" required></label><button class="primary-btn" type="submit" data-en="Analyze image" data-kn="ಚಿತ್ರ ವಿಶ್ಲೇಷಿಸಿ">Analyze image</button></form>
+      <div class="result" id="diseaseResult" aria-live="polite"></div>
+    </div>
+
+    <div class="tool-panel" id="crop">
+      <div class="tool-title"><span class="feature-icon blue">🧪</span><div><h2 data-en="Soil & crop advisor" data-kn="ಮಣ್ಣು ಮತ್ತು ಬೆಳೆ ಸಲಹೆಗಾರ">Soil & crop advisor</h2><p data-en="Enter soil test values for an initial crop screening." data-kn="ಆರಂಭಿಕ ಬೆಳೆ ಸಲಹೆಗಾಗಿ ಮಣ್ಣಿನ ಪರೀಕ್ಷೆಯ ಮೌಲ್ಯಗಳನ್ನು ನಮೂದಿಸಿ.">Enter soil test values for an initial crop screening.</p></div></div>
+      <form id="cropForm" class="form-grid">
+        <label>Nitrogen (N)<input type="number" id="nitrogen" value="50" min="0" max="300" required></label>
+        <label>Phosphorus (P)<input type="number" id="phosphorus" value="40" min="0" max="300" required></label>
+        <label>Potassium (K)<input type="number" id="potassium" value="40" min="0" max="300" required></label>
+        <label>Soil pH<input type="number" id="ph" value="6.5" min="0" max="14" step="0.1" required></label>
+        <label class="full">Seasonal rainfall (mm)<input type="number" id="rainfall" value="100" min="0" max="3000" required></label>
+        <button class="primary-btn full" type="submit" data-en="Suggest crops" data-kn="ಬೆಳೆಗಳನ್ನು ಸೂಚಿಸಿ">Suggest crops</button>
+      </form>
+      <div class="result" id="cropResult" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="weather-panel" id="weather">
+    <div><span class="eyebrow">LOCAL CONDITIONS</span><h2 data-en="Weather for your area" data-kn="ನಿಮ್ಮ ಪ್ರದೇಶದ ಹವಾಮಾನ">Weather for your area</h2><p data-en="Look up current conditions by town or district." data-kn="ಊರು ಅಥವಾ ಜಿಲ್ಲೆಯ ಪ್ರಸ್ತುತ ಹವಾಮಾನ ತಿಳಿಯಿರಿ.">Look up current conditions by town or district.</p></div>
+    <form id="weatherForm" class="weather-search"><input id="cityInput" value="Bengaluru" placeholder="Enter town or district"><button type="submit">Check weather</button></form>
+    <div id="weatherResult" class="weather-result" aria-live="polite"></div>
+    <small>Weather data: Open-Meteo. Forecasts may change; check official local alerts before farm operations.</small>
+  </section>
+
+  <footer><div class="brand"><span class="brand-icon">🌱</span><span>AgriMind <b>AI</b><small>SMART FARMING COMPANION</small></span></div><p>Made with care for the farming community.</p></footer>
+</main>
+<div id="toast" class="toast" role="status"></div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
